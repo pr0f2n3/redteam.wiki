@@ -6,7 +6,7 @@
 * [Viper](https://github.com/FunnyWolf/Viper)
 > 上线 viper
 > 添加路由
-> 设置代理
+> 配置代理
 * MSF
 ### 钓鱼平台
 * [Gophish](https://github.com/gophish/gophish)
