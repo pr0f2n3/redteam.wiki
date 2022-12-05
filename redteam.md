@@ -1,4 +1,4 @@
-### 内网隧道搭建
+### 内网代理隧道搭建
 * frp
 * ngrok
 * [Neo-reGeorg - GitHub](https://github.com/L-codes/Neo-reGeorg)
